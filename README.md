@@ -25,7 +25,8 @@ refactor, makes the copter overshoot the mission corners. Full report:
   Found while studying a benchmark regression; fixed upstream in
   [ArduPilot/ardupilot#34624](https://github.com/ArduPilot/ardupilot/pull/34624).
 - In AUTO, a spline waypoint followed by NAV_DELAY flies the copter into the ground. Found on the
-  first flight of a new scenario: [ArduPilot/ardupilot#34651](https://github.com/ArduPilot/ardupilot/issues/34651) (open).
+  first flight of a new scenario: [ArduPilot/ardupilot#34651](https://github.com/ArduPilot/ardupilot/issues/34651);
+  fixed upstream in [ArduPilot/ardupilot#34784](https://github.com/ArduPilot/ardupilot/pull/34784).
 - On real ArduPilot regressions, with the culprit commit known only to the benchmark, the shipped
   scenarios and ArduPilot's autotest together detect 4 of 12 dev cases (3 of them with scenarios
   written after the case was studied) and 3 of 5 blind holdout cases ([Benchmarks](#benchmarks)). The misses are mostly behaviours no scenario flies; `coverage`
